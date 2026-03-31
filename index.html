@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>dipeshholidayhimachal</title>
+        <meta name="keywords" content="">
+        <meta name="description" content="">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Mobile Specific Meta -->
+<meta name="viewport" content="initial-scale=1.0, width=device-width, height=device-height">
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/style.css">
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/responsive.css">
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/easy-responsive-tabs.css">
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/js/jquery-v1.11.3.js"></script>
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/js/jquery.easyResponsiveTabs.js"></script>
+<script>
+
+
+/*==========================================================
+               nav togel js
+=============================================================*/
+
+$(document).ready(function(e) {
+    $(".hamberger").click(function(){
+        $(".main-menu").toggle(500);
+        });
+});
+
+</script>
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/js/bootstrap.min.js"></script>
+<!-- main slider files -->
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/js/jquery.flexslider-min.js"></script>
+<!-- owl carousal files -->
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/owe-crasoul/owl.carousel.css">
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/owe-crasoul/owl.theme.css">
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/flexslider.css">
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/owe-crasoul/owl.carousel.js"></script>
+
+<!-- owl gallery files -->
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/gallery/js/isotope.min.js"></script>
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/gallery/js/jquery.appear.js"></script>
+
+<link rel="stylesheet" href="https://www.heritageholidayhimachal.com/resources/vendors/prettyphoto/css/prettyPhoto.css">
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/vendors/prettyphoto/js/jquery.prettyPhoto.js"></script>
+<script type="text/javascript" src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/css/gallery/js/custom.js"></script>
+
+
+    <script>
+            function openModal() {
+              document.getElementById('myModal').style.display = "block";
+            }
+
+            function closeModal() {
+              document.getElementById('myModal').style.display = "none";
+            }
+
+            var slideIndex = 1;
+            showSlides(slideIndex);
+
+            function plusSlides(n) {
+              showSlides(slideIndex += n);
+            }
+
+            function currentSlide(n) {
+              showSlides(slideIndex = n);
+            }
+
+            function showSlides(n) {
+              var i;
+              var slides = document.getElementsByClassName("mySlides");
+              var dots = document.getElementsByClassName("demo");
+              var captionText = document.getElementById("caption");
+              if (n > slides.length) {slideIndex = 1}
+              if (n < 1) {slideIndex = slides.length}
+              for (i = 0; i < slides.length; i++) {
+                  slides[i].style.display = "none";
+              }
+              for (i = 0; i < dots.length; i++) {
+                  dots[i].className = dots[i].className.replace(" active", "");
+              }
+              slides[slideIndex-1].style.display = "block";
+              dots[slideIndex-1].className += " active";
+              captionText.innerHTML = dots[slideIndex-1].alt;
+            }
+        </script>
+
+
+     <script>
+    $(document).ready(function() {
+
+      var owl = $("#owl-demo");
+
+      owl.owlCarousel();
+
+      // Custom Navigation Events
+      $(".next").click(function(){
+        owl.trigger('owl.next');
+      })
+      $(".prev").click(function(){
+        owl.trigger('owl.prev');
+      })
+      $(".play").click(function(){
+        owl.trigger('owl.play',1000);
+      })
+      $(".stop").click(function(){
+        owl.trigger('owl.stop');
+      })
+
+
+    });
+    </script>
+   <script>
+            ajaxurl = "https://www.heritageholidayhimachal.com/" + "ajax_request/get_request";
+        </script>
+    <script type="text/javascript">
+
+$(document).ready(function () {
+
+$('#parentHorizontalTab').easyResponsiveTabs({
+type: 'default', //Types: default, vertical, accordion
+width: 'auto', //auto or any width like 600px
+fit: true, // 100% fit in a container
+closed: 'accordion', // Start closed if in accordion view
+tabidentify: 'hor_1', // The tab groups identifier
+activate: function (event) { // Callback function if tab is switched
+var $tab = $(this);
+var $info = $('#nested-tabInfo');
+var $name = $('span', $info);
+
+$name.text($tab.text());
+
+$info.show();
+}
+});
+
+$('#ChildVerticalTab_1').easyResponsiveTabs({
+type: 'vertical',
+width: 'auto',
+fit: true,
+tabidentify: 'ver_1', // The tab groups identifier
+activetab_bg: '#fff', // background color for active tabs in this group
+inactive_bg: '#F5F5F5', // background color for inactive tabs in this group
+active_border_color: '#c1c1c1', // border color for active tabs heads in this group
+active_content_border_color: '#5AB1D0' // border color for active tabs contect in this group so that it matches the tab head border
+});
+
+});
+</script>
+
+
+
+
+</head>
+<body>
+
+<!-----header begin---->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-section">
+                 <div class="col-md-4 col-zero">
+                    <div class="logo-section">
+                      <a href="https://www.heritageholidayhimachal.com/">
+ <img src="https://www.heritageholidayhimachal.com/resources/media/1520510086-243379827cheritage himachal.png" class="img-responsive" />
+                                    </a>
+                       </div>
+                  </div>
+                  
+                  <div class="col-md-8 col-zero">
+                    <div class="top-contact-detail">
+                     <ul>
+                     
+                             <li>
+                                                    <div class="icon-area">
+                                                        <i class="fa fa-phone"></i>
+                                                    </div>
+                                                    <div class="text-area">
+                                                        <span>Call Us</span>
+                                                        <a>+9266135090</a>
+                                                    </div>
+                                                </li>
+<li>
+                                                    <div class="icon-area">
+                                                        <i class="fa fa-envelope"></i>
+                                                    </div>
+                                                    <div class="text-area">
+                                                        <span>Get In Touch</span>
+                                                        <a href="#">dippeshpandit@gmail.com.com</a>
+                                                    </div>
+                                                </li>                                
+                            </ul>
+                       </div>
+                  </div>
+                </div>
+            </div>
+        
+        </div>
+    <!-----header end---->
+    
+    <!-----menu begin---->
+    <div class="menu-bar">
+        <div class="container">
+            
+            <div class="menu-section">
+                <div class="hamberger">
+                    <i class="fa fa-bars"></i>
+                    <span>menu</span>
+                </div>
+                
+                <ul id="nav" class="main-menu"><li class="active"><a href="https://www.heritageholidayhimachal.com/">Home</a></li><li class=""><a href="https://www.heritageholidayhimachal.com/about-us">About Us</a></li><li class=""><a href="https://www.heritageholidayhimachal.com/himachal-tour">Himachal-tour</a></li><li class=""><a href="">Other Tours</a> <ul>          <li><a href="https://www.heritageholidayhimachal.com/north-india-tour">North India Tour</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/rajasthan-tour">Rajasthan Tour</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/pilgrimage-tour">Pilgrimage Tour</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/golden-triangle-tour">Golden Triangle Tour</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/adventure-tour">Adventure Tour</a></li>
+           </ul></li><li class=""><a href="">Car-Rentals</a> <ul>          <li><a href="https://www.heritageholidayhimachal.com/rental-vehicles-choice">Rental Vehicles Choice</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/rental-rates-and-enquiry">Rental Rates and Enquiry</a></li>
+           </ul></li><li class=""><a href="">Information</a> <ul>          <li><a href="https://www.heritageholidayhimachal.com/terms-and-conditions">Terms and Conditions</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/planning-your-india-trip">Planning your India trip</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/indian-weather--climate-guide">Indian Weather & Climate Guide</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/vaccination--water-precautions-in-india">Vaccination & Water Precautions in India</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/maps">Maps</a></li>
+                    <li><a href="https://www.heritageholidayhimachal.com/terms--conditions">Terms & Conditions</a></li>
+           </ul></li><li class=""><a href="https://www.heritageholidayhimachal.com/contact">Contact Us</a></li></ul>              
+                </div>
+            </div>
+        </div>
+ <!-----menu end---->
+
+<!<!-- main slider begin -->
+    <div class="banner-section">
+    <div class="container">
+    <div class="flexslider">
+    <ul class="slides">
+                               
+    <li>
+        <img src="banner1.png" alt="banner1">
+    </li>
+                                   
+    <li>
+        <img src="banner2.png" alt="banner2">
+    </li>
+                                   
+    <li>
+        <img src="banner3.png" alt="banner3">
+    </li>
+                                   
+    <li>
+        <img src="banner4.png" alt="banner4">
+    </li>
+                        </ul>
+        </div>
+        </div>       
+        </div>
+<!-- main slider end -->
+
+        <div class="container" >
+<div class="col-md-12">                                <!--give start-->
+
+                                <div class="give">
+                                    <!--<div class="give-image zero">
+                                        <div class="col-md-1 col-zero">
+                                            <div class="stunning-image">
+                                                <img src="http://www.heritageholidayhimachal.com/resources/media/1503379719_icon_0.png" class="img-responsive img-circle">
+                                            </div>
+                                        </div>
+                                    </div>-->
+
+                                    <div class="give-content zero">
+                                        <div class="col-md-11 ">
+                                        <div class="stunning-text">
+                                        
+                                            <h2>Welcome to dipesh himachal holiday</h2>
+                                            <p>dipesh Holiday Himachal Tours  has provided travelers with the highest quality holidays. We set our own high standards for delivering excellent holidays with state-of-the-art luxury coaches; prompt and pleasant customer service; the best hotels; and carefully chosen visits and entertainment. and we continue to improve our tours and our services.                                                                                                </p>
+                                            </div>
+                                            
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--give end-->
+
+
+                                    </div><div class="col-md-4">                                
+                                <div class="feature-service">
+ <a href="http://www.heritageholidayhimachal.com/tours">
+                                    <img src="http://www.heritageholidayhimachal.com/resources/media/1519806272_round-1_0.png" class="img-responsive" alt="no text">
+                                    <h1>Tours</h1>
+                                    <p>Needless to say that vacations are meant leisure time to go at some exotic travel destinations... </p>
+                                    </a>
+                                                                            <a class="btn-blue" href="http://www.heritageholidayhimachal.com/tours">
+                                            Read More                                        </a>
+                                                                        </div>
+
+                                            </div><div class="col-md-4">                                
+                                <div class="feature-service">
+ <a href="http://www.heritageholidayhimachal.com/family">
+                                    <img src="http://www.heritageholidayhimachal.com/resources/media/1519806272_round-2_1.png" class="img-responsive" alt="no text">
+                                    <h1>Family </h1>
+                                    <p>Family tours are especially designed for families those are looking for spending extraordinary... </p>
+                                    </a>
+                                                                            <a class="btn-blue" href="http://www.heritageholidayhimachal.com/family">
+                                            Read More                                        </a>
+                                                                        </div>
+
+                                            </div><div class="col-md-4">                                
+                                <div class="feature-service">
+ <a href="http://www.heritageholidayhimachal.com/hotels">
+                                    <img src="http://www.heritageholidayhimachal.com/resources/media/1519806272_round-3_2.png" class="img-responsive" alt="no text">
+                                    <h1>Hotels</h1>
+                                    <p>Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions .. </p>
+                                    </a>
+                                                                            <a class="btn-blue" href="http://www.heritageholidayhimachal.com/hotels">
+                                            Read More                                        </a>
+                                                                        </div>
+
+                                            </div><div class="col-md-12">          
+
+                               
+                    <!--        <h1>-1</h1>
+                                <h1>1</h1>
+                                <h1>0</h1>   -->
+                                
+                                                    <!--printing category name and storeing its id to $ctgry_list-->
+                                        <div class="product-gallery">
+        <div class="container">
+            <div class="col-md-12">
+                <div class="gallery-title">
+                    <h1>Tour-Packages</h1>
+                </div>
+                <section id="works" class="page-section">
+                            <div class="mixed-grid pad">
+                        <div class="filter-menu">
+                        <ul class="nav black works-filters text-center" id="filters">
+                            <li class="filter active" data-filter=".all" >all</li>
+                                                <li class="filter" data-filter=".cat44">North India Tour</li>
+                                            <li class="filter" data-filter=".cat45">Rajasthan Tour</li>
+                                            <li class="filter" data-filter=".cat46">Pilgrimage Tour</li>
+                                            <li class="filter" data-filter=".cat47">Golden Triangle Tour</li>
+                                            <li class="filter" data-filter=".cat48">Adventure Tour</li>
+                                            <li class="filter" data-filter=".cat50">Himachal-tour</li>
+                                            </ul>
+                        </div>
+div class="clearfix"></div>
+                    <div class="masonry-grid grid-col-4">
+                    <div class="grid-sizer"></div>
+                    <!--items start-->
+                                        <div class="grid-item all cat44">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/travel/1519713062_clutrl 1_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/india-cultural-tour">
+India Cultural Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>India Cultural Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/india-cultural-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat44">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/travel/1519713654_taj-mahal_2.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/taj-mahal-tour">
+Taj Mahal Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Taj Mahal Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.dipeshholidayhimachal.com/taj-mahal-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat44">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/travel/1519713654_north-india-tourism_1.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/-north-india-culinary-tour">
+ North India Culinary Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4> North India Culinary Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/-north-india-culinary-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat44">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/travel/1519713654_leh_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/golden-triangle-with-leh">
+Golden Triangle with Leh</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Golden Triangle with Leh</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/golden-triangle-with-leh">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat44">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/travel/1519713890_udaypur_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/golden-triangle-with-udaipur">
+Golden Triangle with Udaipur</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Golden Triangle with Udaipur</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/golden-triangle-with-udaipur">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat45">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/ngo/1519715457_rom-rjsthan_2.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.dipeshholidayhimachal.com/romantic-rajasthan-tour">
+Romantic Rajasthan Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Romantic Rajasthan Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/romantic-rajasthan-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat45">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/ngo/1519715457_dej rajsthn_1.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/rajasthan-desert-safari-tour">
+Rajasthan Desert Safari Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Rajasthan Desert Safari Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/rajasthan-desert-safari-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat45">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/ngo/1519715816_amber-fort_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/forts-">
+Forts & palaces of Rajasthan</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Forts & palaces of Rajasthan</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/forts-">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat45">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/ngo/1519715457_3914c91140bae84875ff87c588779079_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/discover-rajasthan-tour">
+Discover Rajasthan Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Discover Rajasthan Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/discover-rajasthan-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat45">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/1519716108_royal-rajasthan-tour (1)_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/-royal-rajasthan-tour">
+ Royal Rajasthan Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4> Royal Rajasthan Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/-royal-rajasthan-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat46">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/logistic/1519717213_chardhamyatra_4.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/char-dham-yatra-tour">
+Char Dham Yatra Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Char Dham Yatra Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/char-dham-yatra-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat46">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/logistic/1519717213_bb_3.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/land-of-buddha-tour">
+Land Of Buddha Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Land Of Buddha Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/land-of-buddha-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat46">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/logistic/1519717213_kailash-mansarovar-yatra-2018_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/kailash-mansarovar-yatra">
+Kailash Mansarovar Yatra</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Kailash Mansarovar Yatra</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/kailash-mansarovar-yatra">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat46">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/logistic/1519717213_Vaishno-Devi_19_142_vaishno_devi_938_410_1.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/vaishno-devi-yatra-tour">
+Vaishno Devi Yatra Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Vaishno Devi Yatra Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/vaishno-devi-yatra-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/logistic/1519717213_badrinath-kedarnath_2.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/-do-dham-yatra-tour">
+ Do Dham Yatra Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4> Do Dham Yatra Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/-do-dham-yatra-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat47">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/Pharmacy/1519718067_goldenland8_2.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/-golden-triangle-with-khajuraho">
+ Golden Triangle With Khajuraho</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4> Golden Triangle With Khajuraho</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/-golden-triangle-with-khajuraho">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat47">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/Pharmacy/1519718067_images_4.jpeg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/-golden-triangle-with-wildlife">
+ Golden Triangle With Wildlife</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4> Golden Triangle With Wildlife</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/-golden-triangle-with-wildlife">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat47">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/Pharmacy/1519718067_images (1)_3.jpeg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/golden-triangle-with-varanasi">
+Golden Triangle With Varanasi</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Golden Triangle With Varanasi</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/golden-triangle-with-varanasi">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat47">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/Pharmacy/1519718067_Goa_1.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/golden-triangle-with-goa">
+Golden Triangle With Goa</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Golden Triangle With Goa</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/golden-triangle-with-goa">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat47">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/Pharmacy/1519718067_UH_yoga_ayurveda-min_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/golden-triangle-with-ayurveda">
+Golden Triangle With Ayurveda</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Golden Triangle With Ayurveda</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/golden-triangle-with-ayurveda">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat48">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/1519722297_rafting_3.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/river-raffting-tour">
+River Raffting Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>River Raffting Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/river-raffting-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat48">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/1519722297_lehladakh1-1086561823_0_2.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/ladakh-adventure-tour">
+Ladakh Adventure Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Ladakh Adventure Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/ladakh-adventure-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat48">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/1519722297_tour33_4.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/paragliding-tour">
+Paragliding Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Paragliding Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/paragliding-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat48">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/1519722297_tours_and_travel_visit_himalaya_treks_pvt.ltd_foto_2_125576949_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/himalaya-trekking-tour">
+Himalaya Trekking Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Himalaya Trekking Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/himalaya-trekking-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat48">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/1519722297_bursa-jeep-safari-tour-1_1.jpeg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/jeep-safari-tour">
+Jeep Safari Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Jeep Safari Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/jeep-safari-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat50">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/1520063976_Manali-Volvo-Package_2.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/kullu-manali-volvo-tour">
+Kullu Manali Volvo Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Kullu Manali Volvo Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/kullu-manali-volvo-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat50">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/1520063976_manali3-1_1.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/himachal-car-tour-packages">
+Himachal Car Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Himachal Car Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/himachal-car-tour-packages">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       <div class="grid-item all cat50">
+                      <img  src="http://www.heritageholidayhimachal.com/resources/media/1520063976_trip-to-Shimla-Kullu-Manali-honeymoon-couple-6-Days-5-Nights-trip_0.jpg" alt="no text" class="img-responsive" style="width: 100%; height: 250px;" />  <div class="filter_title">
+<a href="https://www.heritageholidayhimachal.com/himachal-honymoon-tour">
+Himachal Honymoon Tour</a>
+  </div>
+                     <!--<img src="images/1.jpg" alt="Recent Work" class="img-responsive" />-->
+                                <div class="img-overlay"></div>
+                                <div class="figcaption">
+                                <!-- <div class="caption-block">
+                                    <h4>Himachal Honymoon Tour</h4>
+                                    
+                                </div> -->
+                                <!-- Image Popup-->
+                                                               <a href="https://www.heritageholidayhimachal.com/himachal-honymoon-tour">
+                                    <i class="fa fa-link"></i>
+                                </a>
+                            </div>   
+                    </div>
+                                       
+              
+                
+                    <!--itemsend-->
+                    
+                    </div>        
+                    </div>
+                </section>     
+                </div>
+                </div>
+                </div>
+                    
+                                
+                                
+                           
+                            
+             
+                                    </div><div class="col-md-6">                                          <div class="col-md-12">
+                     <div class="chapter-titles">
+                              <h3 class="title">Latest News</h3>
+                        </div>          
+                        </div>
+div class="col-md-6">
+            <div class="recent-post-big">
+                <div class="recent-image-big">
+                    <a href="#"><img class="img-responsive"  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/ngo/1519715457_dej rajsthn_1.jpg" alt="no text"></a>
+                </div>
+                
+                <div class="recent-post-contant">
+                <h2><a href="https://www.heritageholidayhimachal.com/rajasthan-desert-safari-tour-1">Rajasthan Desert Safari Tour</a></h2>
+                <p>&nbsp;got the opportunity of exploring this amazing place Rajasthan and I'm very thankful to Heritage Holiday Himachal for their extended service. Thu</p>
+                </div>
+                
+            </div>
+            </div>
+            
+                        
+                                            
+             
+             <div class="col-md-6">
+            <div class="recent-post-big">
+                <div class="recent-image-big">
+                    <a href="#"><img class="img-responsive"  src="http://www.heritageholidayhimachal.com/resources/media/portfolio/travel/1519713654_leh_0.jpg" alt="no text"></a>
+                </div>
+                
+                <div class="recent-post-contant">
+                <h2><a href="https://www.heritageholidayhimachal.com/golden-triangle-with-leh-1">Golden Triangle with Leh</a></h2>
+                <p>This trip turned out to be truly mesmerizing for each one of us and we can’t agree more, we all arrived at our destinations with cards full of warm </p>
+                </div>
+                
+            </div>
+            </div>
+            
+                        
+                                                           </div><div class="col-md-6">                     <!--testimonial-start-->
+                     <div class="chapter-titles">
+                              <h3 class="title">Whats our client says</h3>
+                        </div>
+                        
+                        <div id="text-carousel" class="carousel slide" data-ride="carousel">
+                           <div class="col-md-12 col-sm-12 col-xs-12">
+            <div class="carousel-inner">
+
+
+                                      
+                      
+                      
+                      
+                      <!-- testimonial section begin -->
+                     
+                <div class="item active" > 
+                                   
+                    <div class="carousel-item-image">
+                        <img src="http://www.heritageholidayhimachal.com/resources/media/testimonial/1552382621_ico1_0.png" class="center-block" alt="no text">
+                    </div>
+                    
+                  <div class="testimonial-text">
+                    <p>Visiting Rajasthan was an experience of royalty. It reminds us of the ancient Kings, warriors and other royalties. I am privileged that I got the opportunity to visit this place. Thanks to Atulya Rajasthan.Best services and great packages!&nbsp;</p>
+                    </div>
+                    
+                    <div class="testimonial-author">
+                    <h5>Ankit</h5>
+                    </div>
+            </div>
+           
+                <!-- testimonial section end -->
+                
+                                      
+                      
+                      
+                      
+                      <!-- testimonial section begin -->
+                     
+                <div class="item " > 
+                                   
+                    <div class="carousel-item-image">
+                        <img src="http://www.heritageholidayhimachal.com/resources/media/testimonial/1552382621_ico1_0.png" class="center-block" alt="no text">
+                    </div>
+                    
+                  <div class="testimonial-text">
+                    <p>our family holiday trip to Rajasthan was fun-filled and peaceful. The resorts were stunning! The food, ambience and the staff.. everything was excellent. Thank you Atulya Rajasthan, it wouldn’t have been possible without you</p>
+                    </div>
+                    
+                    <div class="testimonial-author">
+                    <h5>Subhash</h5>
+                    </div>
+            </div>
+           
+                <!-- testimonial section end -->
+                
+                             </div>
+             </div>
+             </div>
+             </div>
+                  <div class="col-md-12"><div class="homepage-section">
+
+    <div class="homepage-section-inner">
+                     <style>
+
+.homepage-section {
+    padding: 0px 0px;
+}
+
+.homepage-section-inner {
+    padding: 0px 0px;
+}
+.helpline {
+    width: 100%;
+    height: auto;
+    padding: 10px 0 10px 0;
+    background-color:  #00a680;
+    margin-bottom: 30px;
+margin-top: 30px;
+}
+
+</style>
+
+
+
+
+
+
+<div class="homepage-section">
+
+    <div class="homepage-section-inner">
+                     <div class="helpline">
+<p style="text-align:center; color:#FFF; font-size:20px; line-height:32px;">We are always here to help you. <span style="color:#1f3120;">Don't hesitate to contact us anytime!</span><br>
+<strong>+91-8810434410                  
+
+ </strong> <span style="color:#1f3120;">or</span> <a style="color:#FFF" href="# "><strong>info@heritageholidayhimachal.com</strong></a></p>
+
+</div>                </div>
+                                
+                   </div>               </div>
+                                
+                   </div>   </div> </div > 
+       <!--footer start-->
+<div class="footer-section">
+<div class="container">
+                
+                <div class="col-md-3">
+        <div class="footer-title"><h4>About Our Company</h4></div>
+        <div class="footer-box">
+            <!-- <div class="footer-box-logo">
+               <img src="https://www.heritageholidayhimachal.com/resources/themes_resource/blue_diamond/images/footer-logo.png" class="img-responsive"> 
+                </div> -->
+                
+                <div class="footer-box-text">
+                <p>Heritage Holiday Himachal Tours has provided travelers with the highest quality holidays. We set our own high standards for delivering excellent holidays with state-of-the-art luxury coaches; prompt and pleasant customer service; the best hotels; and carefully chosen visits and entertainment. </p>
+                </div>
+                
+                
+            </div>        </div>
+            
+            <div class="col-md-3">
+            <div class="footer-title"><h4>Useful Links</h4></div>
+        <div class="footer-box">
+   <div class="useful-links-list">
+       <ul>
+            <li><a href="https://www.heritageholidayhimachal.com/north-india-tour"><i class="fa fa-angle-right"></i>North India Tour</a></li>
+            <li><a href="https://www.heritageholidayhimachal.com/rajasthan-tour"><i class="fa fa-angle-right"></i>Rajasthan Tours</a></li>
+            <li><a href="https://www.heritageholidayhimachal.com/pilgrimage-tour"><i class="fa fa-angle-right"></i>Pilgrimage Tour</a></li>
+            <li><a href="https://www.heritageholidayhimachal.com/golden-triangle-tour"><i class="fa fa-angle-right"></i>Golden Triangle Tour</a></li>
+            <li><a href="https://www.heritageholidayhimachal.com/adventure-tour"><i class="fa fa-angle-right"></i>Adventure Tour</a></li>
+         </ul>
+     </div>
+</div>        </div>
+            
+            <div class="col-md-3">
+            <div class="footer-title"><h4>Get in Touch</h4></div>
+        <div class="footer-box">
+                <div class="get-list">
+                <ul>
+                    <li><i class="fa fa-map-marker"></i>
+<strong>Kamal Kumar Sharma</strong><br />
+ <i class="fa fa-fw"> </i>  Heritage Himachal holiday<br />
+
+   <i class="fa fa-fw"> </i>  A-304 20  foot Road Harsh Vihar<br />
+                         <i class="fa fa-fw"></i>  New Delhi  110093 <br/> 
+ <i class="fa fa-fw"></i> 
+Helpline No.: +91-8810434410
+</li>
+              
+                    
+                    
+                        <li><i class="fa fa-envelope-o"></i>info@heritageholidayhimachal.com </li>
+                    
+                    </ul>
+                </div>
+            </div>        </div>
+            <div class="col-md-3">
+            <div class="footer-title"><h4>Connect With Us</h4></div>
+        <div class="footer-box">    
+        <div class="footer-social">
+                     
+                     <ul>
+                    <li><a href="https://www.facebook.com/Heritage-Holiday-Himachal-2083450035207158/?ref=aymt_homepage_panel" target="_blank"><i class="fa fa-facebook"></i>facebook</a></li>
+                        <li><a href="#"><i class="fa fa-twitter"></i>twitter</a></li>
+                        <li><a href="#"><i class="fa fa-linkedin"></i>linkedin</a></li>
+                       <li><a href="#"><i class="fa fa-google-plus"></i>google +</a></li>
+                       <li><a href="#"><i class="fa fa-youtube"></i>youtube</a></li>       
+                   </ul>
+         </div>
+</div>        </div>
+                                            
+    </div>
+</div>
+
+<!--footer end-->
+
+<!--copyright start-->
+<div class="copyright-section">
+<div class="container">
+    
+    <div class="devider"></div>
+    
+    <div class="col-md-6">
+    <div class="copy-left">
+        Copyright © 2018 dipeshholidayhimachal. All rights reserved.         </div>
+        </div>
+        <div class="col-md-6">
+        <div class="copy-right">
+         <span><a href="http://itinfotechnologies.com/" target="_blank"><strong>Best Web Design Company</strong></a> | Destination to <a href="http://bizrefpro.com/" target="_blank">Grow Your Business</a><span>
+        </div> 
+        </div>
+
+    </div>
+</div>
+<!--copyright end-->
+
+</body>
+</html>
+
+
+
+                                      
